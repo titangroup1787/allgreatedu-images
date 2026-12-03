@@ -1,0 +1,256 @@
+<div id="age">
+<div class="util"><div class="wrap">
+  <span>부산 사직동 · 고등 자기주도학습관 · 입시컨설팅</span>
+  <nav><a class="tel" href="tel:01056578361">☎ 010-5657-8361</a><a href="https://allgreatedu.app">학생 로그인</a><a href="#faq">자주 묻는 질문</a><a href="https://www.instagram.com/allgreatedu1/">인스타그램</a><a href="https://www.youtube.com/@allgreatedu/featured">유튜브</a><a href="https://blog.naver.com/allgreatedu">블로그</a></nav>
+</div></div>
+
+<header class="gnb"><div class="wrap">
+  <a class="logo" href="#top"><span class="mark">올</span><span><b>올바른에듀</b><small>ALL GREAT EDUCATION</small></span></a>
+  <nav class="menu" id="menu">
+    <a href="#about">왜 올바른에듀</a><a href="#program">프로그램</a><a href="#day">하루 일과</a><a href="#app">학습관리 앱</a><a href="#price">가격 안내</a><a href="#space">학습 공간</a><a href="#visit">오시는 길</a>
+  </nav>
+  <a class="btn" href="#book">상담 신청</a>
+  <button class="burger" id="burger" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top" aria-label="학원 메인 비주얼">
+  <div class="slide on"><img data-img="h1.jpg" alt="입시설명회가 열린 몰입관"></div>
+  <div class="slide"><img data-img="h2.jpg" alt="밝은 몰입관 전경"></div>
+  <div class="slide"><img data-img="h3.jpg" alt="카페에서 공부하는 학생들"></div>
+  <div class="slide"><img data-img="h4.jpg" alt="코칭데이 소그룹 멘토링"></div>
+  <div class="slide"><img data-img="h5.jpg" alt="카페형 학습 공간"></div>
+  <div class="slide"><img data-img="h6.jpg" alt="멘토와 함께하는 학습 점검"></div>
+  <div class="copy"><div class="wrap">
+    <p class="k">올바른에듀 자기주도학습관</p>
+    <h1>올바른 방향을 잡고,<br>스스로 걸어가게 합니다.</h1>
+    <p class="s">계획 → 실행 → 점검 → 피드백. 혼자서도 공부할 수 있는 힘을 훈련과 관심으로 완성합니다.</p>
+    <a class="btn white" href="#program">프로그램 보기</a>
+  </div></div>
+  <div class="ctrl" id="ctrl"></div>
+</section>
+
+<div class="wrap book" id="book">
+  <form id="bookForm">
+    <label>학년<select required><option value="">선택하세요</option><option>고1</option><option>고2</option><option>고3</option><option>N수</option><option>기타</option></select></label>
+    <label>관심 과정<select><option>학습관</option><option>학습관 + 입시컨설팅</option><option>학습관 + 입시컨설팅 + 탐구활동</option><option>주말반 · 주중 3일반</option><option>윈터 · 썸머 학습관</option></select></label>
+    <label>연락 가능 시간<select><option>평일 오전</option><option>평일 오후</option><option>평일 저녁</option><option>주말</option></select></label>
+    <label>보호자 연락처<input type="tel" placeholder="010-0000-0000" required></label>
+    <button class="btn" type="submit">상담 신청하기</button>
+  </form>
+  <div class="msg" id="bookMsg">신청 후 1일 이내에 직접 연락드려 사전 미팅 일정을 잡습니다. (시안 화면 — 실제 접수는 상담 신청 폼 연결 후 작동)</div>
+</div>
+
+<section class="band" id="program"><div class="wrap">
+  <div class="head">
+    <div><h2>프로그램</h2><p class="lead">자기주도학습 기본 과정부터 입시컨설팅·탐구활동, 방학 집중 과정까지.</p></div>
+    <div class="arrows"><button id="prev" aria-label="이전">←</button><button id="next" aria-label="다음">→</button></div>
+  </div>
+  <div class="rail" id="rail"></div>
+</div></section>
+
+<section class="band" id="about" style="padding-top:20px"><div class="wrap split">
+  <div class="pic"><img data-img="g9.jpg" alt="몰입관"><img class="sub" data-img="g2.jpg" alt="아치창 앞 코칭"></div>
+  <div>
+    <h2>통제가 아닌 훈련,<br>강요가 아닌 성장</h2>
+    <p class="lead">올바른에듀는 단순히 ‘공부하는 공간’을 제공하지 않습니다. 학생을 억지로 끌고 가는 대신, 스스로 공부를 관리할 수 있도록 시스템을 설계했습니다.</p>
+    <ul>
+      <li>자기주도 학습 역량을 기르고 싶은 학생</li>
+      <li>소통으로 공부 방법의 체계를 세우고 싶은 학생</li>
+      <li>입시 전략을 세워 계획적으로 목표를 이루고 싶은 학생</li>
+      <li>변화하고 싶은데 혼자 힘으로는 어려운 학생</li>
+    </ul>
+    <a class="btn ghost" href="#ceo">대표 컨설턴트 보기</a>
+  </div>
+</div></section>
+
+<section class="band honors"><div class="wrap">
+  <h2>올바른 학습 사이클</h2>
+  <p class="lead">매일, 매주 이 네 단계를 실제로 돌리며 혼자서도 공부할 수 있는 힘을 만듭니다.</p>
+  <div class="feat">
+    <div><svg viewBox="0 0 48 48"><rect x="9" y="8" width="30" height="34" rx="3"/><path d="M16 18h16M16 25h16M16 32h10"/></svg><h3>계획</h3><p>스스로 학습 계획을 수립하는 능력</p></div>
+    <div><svg viewBox="0 0 48 48"><path d="M10 26l9 9 19-21"/></svg><h3>실행</h3><p>계획을 착실히 이행하는 실천력</p></div>
+    <div><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="11"/><path d="M29 29l10 10"/></svg><h3>점검</h3><p>학습 결과를 개인별로 평가하는 메타인지</p></div>
+    <div><svg viewBox="0 0 48 48"><path d="M38 24a14 14 0 1 1-4-9.9M38 8v8h-8"/></svg><h3>피드백</h3><p>개선점을 찾아 다음 계획에 반영하는 성장 마인드</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><div><h2>기록이 남는 학습관</h2><p class="lead">관리가 아니라 ‘성장 설계’. 멘토링과 확인 시스템으로 하루를 함께 만듭니다.</p></div></div>
+  <div class="sys">
+    <div><h3>전 좌석 지정제</h3><p>운영 시간 08~23시, 모든 학생이 자기 자리에서 공부합니다.</p></div>
+    <div><h3>1:1 멘토링 · 코칭 일지</h3><p>전담 멘토와 주 1회 이상 정기 미팅, 대표 컨설턴트의 동기부여·마인드 상담.</p></div>
+    <div><h3>교시별 순찰</h3><p>조교가 교시마다 재실과 집중 상태를 확인합니다.</p></div>
+    <div><h3>순공부시간 자동 집계</h3><p>출결 패드로 공부시간을 기록하고 주간 보고서로 정리합니다.</p></div>
+    <div><h3>오전 집중력 향상 미팅</h3><p>전날의 생활습관을 점검하며 하루를 시작합니다.</p></div>
+    <div><h3>질문 답변 · AI 튜터</h3><p>질문 사진을 올리면 조교가 답변, 대기 없이 바로 해결합니다.</p></div>
+    <div><h3>영어 단어 시험</h3><p>회차별 단어장 시험과 오답 우선 복습.</p></div>
+    <div><h3>컨설팅 미팅</h3><p>등록 시, 그리고 6개월마다 학습·입시 방향을 다시 설계합니다.</p></div>
+    <div><h3>외부 수업 반영</h3><p>학원·과외를 정기 수업으로 등록하면 이탈로 기록되지 않습니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band honors" id="app"><div class="wrap app">
+  <div>
+    <h2>학습관리 앱</h2>
+    <p class="lead">설치 없이 브라우저로 접속하는 올바른에듀 전용 앱. 홈 화면에 추가하면 알림도 받을 수 있습니다.</p>
+    <ul>
+      <li>출결 기록과 순공부시간 자동 집계</li>
+      <li>지각 · 조퇴 · 결석 · 중간외출 사전 신청</li>
+      <li>외부 학원 · 과외 정기 수업 등록</li>
+      <li>질문 사진 업로드 → 조교(TA) 답변, 질문 대기 없음</li>
+      <li>AI 튜터 — 좋은 답변은 저장해 두고 다시 보기</li>
+      <li>영어 단어장과 회차별 시험, 오답 우선 복습</li>
+    </ul>
+    <a class="btn white" href="https://allgreatedu.app">학생 로그인</a>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="scr">
+    <b style="color:var(--navy);font-size:15px">오늘의 학습</b>
+    <div class="row"><span>순공부시간</span><span class="big">7:42</span></div>
+    <div class="row" style="display:block">주간 목표 82%<div class="bar" style="margin-top:8px"><i style="width:82%"></i></div></div>
+    <div class="row"><span>영어 단어 12회차</span><b style="color:var(--blue)">시험 보기</b></div>
+    <div class="row"><span>질문 답변 도착</span><b style="color:var(--blue)">2건</b></div>
+    <div class="row"><span>외출 신청</span><span style="color:var(--muted)">승인됨</span></div>
+    <small style="color:var(--muted);margin-top:auto;text-align:center">화면은 이해를 돕기 위한 예시입니다</small>
+  </div></div>
+</div></section>
+
+<section class="band" id="day" style="background:var(--soft)"><div class="wrap day">
+  <div>
+    <h2>하루 일과</h2>
+    <p class="lead">시간표가 곧 시스템. 80분 공부, 20분 휴식의 리듬으로 하루 최대 11시간을 학습합니다.</p>
+    <p class="note">점심 · 저녁 시간은 공부 시간 집계에서 자동 제외됩니다.<br>지각 · 조퇴 · 결석 · 중간외출은 앱으로 사전 신청합니다.</p>
+  </div>
+  <ol class="tt" id="tt"></ol>
+</div></section>
+
+<section class="band" id="price"><div class="wrap">
+  <div class="head"><div><h2>가격 안내</h2><p class="lead">월 기준 · 정규 과정은 1:1 멘토링 포함</p></div></div>
+  <div class="scroll"><table class="price">
+    <thead><tr><th>과정</th><th>1개월</th><th>6개월 이상</th><th>1년 이상</th></tr></thead>
+    <tbody>
+      <tr><td>학습관</td><td>65만원</td><td>60만원</td><td class="best">55만원</td></tr>
+      <tr><td>학습관 + 입시컨설팅</td><td>75만원</td><td>70만원</td><td class="best">65만원</td></tr>
+      <tr><td>학습관 + 입시컨설팅 + 탐구활동</td><td colspan="3">상담 시 안내</td></tr>
+      <tr><td>주말반 · 주중 3일반 (미지정석)</td><td colspan="3">월 30만원</td></tr>
+      <tr><td>윈터 · 썸머 학습관</td><td colspan="3">방학 기간 75만원 (멘토링 별도 신청, 기간 할인 미적용)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">기간 할인은 계속 등록한 기간을 기준으로 다음 달부터 적용됩니다. </p>
+  <details class="fold"><summary>교습비 등 게시 · 반환 기준 보기</summary><div class="in">
+    <p class="note" style="margin-top:0">교습비 신고 내역 (2023.7.1 기준, 기타경비 0원)</p>
+    <div class="scroll"><table class="fee"><thead><tr><th>교습과목</th><th>총 교습시간 / 월</th><th>교습비 / 월</th></tr></thead><tbody><tr><td>학습컨설팅 Ⅰ</td><td>1,440분</td><td>500,000원</td></tr><tr><td>학습컨설팅 Ⅱ</td><td>3,000분</td><td>850,000원</td></tr><tr><td>학습컨설팅 Ⅲ</td><td>1,440분</td><td>590,000원</td></tr><tr><td>학습컨설팅 Ⅳ</td><td>4,000분</td><td>750,000원</td></tr><tr><td>진로진학 Ⅰ</td><td>1,080분</td><td>400,000원</td></tr><tr><td>진로진학 Ⅱ</td><td>2,400분</td><td>650,000원</td></tr><tr><td>진로진학 Ⅲ</td><td>1,920분</td><td>700,000원</td></tr><tr><td>입시컨설팅 Ⅰ</td><td>960분</td><td>350,000원</td></tr><tr><td>입시컨설팅 Ⅱ</td><td>960분</td><td>300,000원</td></tr><tr><td>입시컨설팅 Ⅲ</td><td>1,440분</td><td>550,000원</td></tr><tr><td>진로·입시 Ⅰ</td><td>1,920분</td><td>600,000원</td></tr><tr><td>진로·입시 Ⅱ</td><td>1,440분</td><td>450,000원</td></tr><tr><td>진로·입시 Ⅲ</td><td>720분</td><td>250,000원</td></tr><tr><td>진로·입시 Ⅳ</td><td>720분</td><td>200,000원</td></tr><tr><td>진로·입시 Ⅴ</td><td>720분</td><td>150,000원</td></tr><tr><td>진로·입시 Ⅵ</td><td>720분</td><td>100,000원</td></tr></tbody></table></div>
+    <p class="note"><b style="color:var(--navy)">교습비 반환 기준</b></p>
+    <div class="refund"><div><b>전액 반환</b><span>교습 시작 전</span></div><div><b>2/3 반환</b><span>총 교습시간 1/3 경과 전</span></div><div><b>1/2 반환</b><span>총 교습시간 1/2 경과 전</span></div><div><b>반환 없음</b><span>총 교습시간 1/2 경과 후</span></div></div>
+    <p class="note">1개월 초과 과정은 해당 월 기준 계산액에 남은 달 교습비 전액을 더해 반환합니다. 학원 사정으로 교습이 중단되면 일할 계산하여 반환합니다.</p>
+  </div></details>
+</div></section>
+
+<section class="band ceo" id="ceo"><div class="wrap grid">
+  <img data-img="ceo.jpg" alt="김민혁 대표 컨설턴트">
+  <div>
+    <h2>김민혁</h2>
+    <p class="role">대표 입시컨설턴트 · 뇌인지 학습 전문가</p>
+    <dl>
+      <dt>현</dt><dd>올바른에듀 대표</dd>
+      <dt>현</dt><dd>마인드그래비티 총괄</dd>
+      <dt>전</dt><dd>CDK 대표 컨설턴트</dd>
+      <dt>전</dt><dd>에듀쿡 입시 본부장 (IT분야)</dd>
+      <dt>전</dt><dd>Ross &amp; Michaels PM</dd>
+      <dt>학력</dt><dd>연세대학교 심리과학이노베이션 대학원<br>The University of Newcastle IT Business 졸업</dd>
+    </dl>
+    <p class="quote">“흔들림 없는 올바른 길.<br>스스로 생각하고 행동하는 힘이 올바른 성장입니다.”</p>
+  </div>
+</div></section>
+
+<section class="band" id="ipsi"><div class="wrap">
+  <div class="head"><div><h2>입시컨설팅</h2><p class="lead">학습관과 함께 월 1회 입시 컨설팅 미팅. 데이터로 지원 전략을 세웁니다.</p></div></div>
+  <div class="stats">
+    <div><b>24,513건</b><span>수시 입결 데이터</span></div>
+    <div><b>5,767건</b><span>정시 입결 데이터</span></div>
+    <div><b>3개년</b><span>입결 추이 분석</span></div>
+  </div>
+  <p class="note">공개 입학정보를 정리한 참고 자료이며, 본 학원의 합격 실적이 아닙니다.</p>
+  <div class="ipsi">
+    <div><h3>성적 현황 관리</h3><p>내신 · 모의고사 성적 흐름을 꾸준히 기록하고 점검합니다.</p></div>
+    <div><h3>지원 전략</h3><p>수시 · 정시 지원 가능 범위와 전략을 함께 세웁니다.</p></div>
+    <div><h3>탐구활동 방향</h3><p>과목별 탐구 주제와 참고 자료로 학생부 방향을 잡습니다.</p></div>
+    <div><h3>입결 검색</h3><p>대학 · 학과별 입시결과 데이터를 바로 찾아봅니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band honors" style="background:var(--navy2)"><div class="wrap">
+  <h2>올바른에듀 크루</h2>
+  <p class="lead">올바른에듀에서 함께 공부한 크루들의 진학 소식입니다.</p>
+  <div class="crew">
+    <div><b>2기</b><span>경희대 의대</span></div>
+    <div><b>3기</b><span>고려대 반도체</span></div>
+    <div><b>4기</b><span>울산대 의대 · 연세대 경영 · 부산대 무역 · 동아대 의대</span></div>
+    <div><b>5기</b><span>동의대 한의대 3명 · 고려대 전기전자 · 서강대 경영 · 교원대 불어교육</span></div>
+    <div><b>6기</b><span>부산대 의대 · 포스텍 · 부산대 경영 · 연세대 산공 등</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="space"><div class="wrap">
+  <div class="head"><div><h2>학습 공간</h2><p class="lead">집중의 정도에 따라 고르는 공간. 전 좌석 지정제, CCTV 운영.</p></div></div>
+  <div class="tiles">
+    <a class="tile" href="#gallery"><img data-img="h2.jpg" alt=""><span>몰입관<small>가장 조용한 집중 구역 · 개인 칸막이 책상</small></span></a>
+    <a class="tile" href="#gallery"><img data-img="g5.jpg" alt=""><span>바른관<small>편안한 분위기의 학습 공간</small></span></a>
+    <a class="tile" href="#gallery"><img data-img="g6.jpg" alt=""><span>카페<small>카페 분위기의 학습 공간</small></span></a>
+    <a class="tile" href="#gallery"><img data-img="h5.jpg" alt=""><span>다이닝룸<small>식사와 휴식</small></span></a>
+    <a class="tile" href="#gallery"><img data-img="g1.jpg" alt=""><span>그린 엔트런스<small>쾌적한 학습 환경</small></span></a>
+  </div>
+</div></section>
+
+<section class="band story" style="padding-top:0"><div class="wrap">
+  <div class="box">
+    <div class="txt">
+      <h2>2026 윈터스쿨<br>코칭데이</h2>
+      <p class="lead" style="margin:0">“이번엔 진짜 달라지고 싶다”는 마음으로 모인 크루들. 고1·2는 등급별 전략과 과목별 실전 학습법, 고3은 실전 복습과 슬럼프 관리를 함께했습니다.</p>
+      <a class="btn ghost" href="https://blog.naver.com/allgreatedu/224183823613" style="align-self:flex-start">코칭데이 후기 보기</a>
+    </div>
+    <img data-img="illu.jpg" alt="올바른에듀 코칭데이 일러스트">
+  </div>
+</div></section>
+
+<section class="band" id="gallery" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><h2>현장 스토리</h2><p class="lead">설명회, 코칭데이, 자습 현장의 모습입니다. 학생 얼굴은 보호를 위해 블러 처리했습니다.</p></div></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap" style="max-width:960px">
+  <div class="head"><div><h2>자주 묻는 질문</h2></div></div>
+  <div class="faq"><details><summary><span><b>Q</b>대상은 누구인가요?</span></summary><p>고등학생이 대상입니다. 학년과 재수 여부는 상담 시 안내해 드립니다.</p></details><details><summary><span><b>Q</b>등록은 어떻게 하나요?</span></summary><p>상담 신청 → 사전 미팅 → 등원 결정 순서입니다. 신청만으로 등원이 확정되지는 않습니다.</p></details><details><summary><span><b>Q</b>성적 기준이 있나요?</span></summary><p>성적보다 태도와 학습 의지를 먼저 봅니다.</p></details><details><summary><span><b>Q</b>다른 학원이나 과외와 병행할 수 있나요?</span></summary><p>정기 수업으로 등록하면 이탈로 기록되지 않습니다.</p></details><details><summary><span><b>Q</b>공부하는지 어떻게 확인하나요?</span></summary><p>출결 기록의 순공부시간, 교시별 재실 · 집중 상태, 코칭 일지를 주간 보고서로 정리합니다.</p></details><details><summary><span><b>Q</b>학부모도 앱을 볼 수 있나요?</span></summary><p>현재 앱은 학생용이며, 학습 상황은 상담을 통해 안내해 드립니다.</p></details><details><summary><span><b>Q</b>휴대폰은 어떻게 관리하나요?</span></summary><p>상담 시 자세히 안내해 드립니다.</p></details><details><summary><span><b>Q</b>결석이나 지각은 어떻게 하나요?</span></summary><p>앱으로 사전 신청하면 승인되어 무단 이탈로 남지 않습니다.</p></details></div>
+</div></section>
+
+<section class="band" id="visit" style="background:var(--soft)"><div class="wrap visit">
+  <a class="map" href="https://naver.me/IFEyxEcL"><span><b style="color:var(--navy);font-size:18px">부산 동래구 사직북로5번길 9, 3층</b><br>네이버 지도에서 보기 →</span></a>
+  <div>
+    <h2>오시는 길 · 상담 안내</h2>
+    <div class="info" style="margin-top:24px">
+      <div><b>주소</b><span>부산광역시 동래구 사직북로5번길 9, 3층</span></div>
+      <div><b>상담 전화</b><a class="tel" href="tel:01056578361" style="font-weight:700;color:var(--navy)">010-5657-8361</a></div>
+      <div><b>운영 시간</b><span>08:00 ~ 23:00</span></div>
+      <div><b>상담</b><span>상담 신청 폼 접수 → 1일 이내 연락 → 사전 미팅 → 등원 결정</span></div>
+      <div><b>이메일</b><span>allgreateducation@gmail.com</span></div>
+      <div><b>대상</b><span>고등학생 · N수생 (성적보다 태도와 학습 의지를 먼저 봅니다)</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>혼자서도 공부할 수 있는 힘, 상담에서 시작하세요</h2>
+  <p>현재 성적과 고민을 남겨 주시면 1일 이내에 직접 연락드립니다.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn white" href="https://allgreatedu.academy/#apply">상담 신청하기</a><a class="btn white tel" href="tel:01056578361" style="background:transparent;color:#fff">☎ 010-5657-8361</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="top">
+    <a class="logo" href="#top"><span class="mark">올</span><span><b>올바른에듀</b><small>ALL GREAT EDUCATION</small></span></a>
+    <nav><a href="#about">왜 올바른에듀</a><a href="#program">프로그램</a><a href="#day">하루 일과</a><a href="#price">가격 안내</a><a href="https://www.instagram.com/allgreatedu1/">인스타그램</a><a href="https://www.youtube.com/@allgreatedu/featured">유튜브</a><a href="https://blog.naver.com/allgreatedu">블로그</a></nav>
+  </div>
+  <div class="biz">올바른에듀 자기주도학습관 · 대표 김민혁 · 사업자등록번호 507-30-41697 · 학원등록번호 제5560호<br>부산광역시 동래구 사직북로5번길 9, 3층 · 상담 010-5657-8361 · allgreateducation@gmail.com<br><a href="https://allgreatedu.app">이용약관</a> · <a href="https://allgreatedu.app"><b style="color:#fff">개인정보처리방침</b></a> · <a href="https://allgreatedu.app">CCTV 운영·관리 방침</a><br>© 올바른에듀. All rights reserved.</div>
+</div></footer>
+
+<div class="float"><a href="tel:01056578361" style="background:#1a8f4a">전화<br>상담</a><a href="https://www.youtube.com/@allgreatedu/featured" style="background:#ff0000">YouTube</a><a href="https://www.instagram.com/allgreatedu1/" style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)">Insta</a><a href="#book">상담<br>신청</a></div>
+<div class="lb" id="lb"><img id="lbImg" alt=""><button id="lbX" aria-label="닫기">×</button></div>
+</div>
