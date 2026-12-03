@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@500;700&display=swap');
 #age{--navy:#002F61;--navy2:#00234a;--blue:#0057b8;--ink:#1f1f1f;--muted:#5b6470;--line:#dfe3e8;--soft:#f4f2ef;--white:#fff}
 #age *,#age{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -47,7 +46,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 #age .dot.on{background:#fff}
 #age .pp{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;cursor:pointer;font-size:13px}
 #age .book{position:relative;z-index:5;margin-top:-64px}
-#age .book form{background:#fff;box-shadow:0 10px 30px rgba(0,25,60,.18);display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr auto;border-radius:6px;overflow:hidden}
+#age .book .bform{background:#fff;box-shadow:0 10px 30px rgba(0,25,60,.18);display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr auto;border-radius:6px;overflow:hidden}
 #age .book label{display:flex;flex-direction:column;justify-content:center;padding:14px 22px;border-right:1px solid var(--line);font-size:12px;color:var(--muted);font-weight:500}
 #age .book select,#age .book input{border:0;font:500 16px "Noto Sans KR",sans-serif;color:var(--ink);background:transparent;padding:4px 0;outline:none;width:100%}
 #age .book .btn{border-radius:0;height:100%;min-height:84px;padding:0 38px;font-size:16px}
@@ -218,7 +217,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 #age .menu.open a{padding:14px 0}
 #age .menu.open a::after{display:none}
 #age header .btn{display:none}
-#age .book form{grid-template-columns:1fr 1fr}
+#age .book .bform{grid-template-columns:1fr 1fr}
 #age .book label{border-bottom:1px solid var(--line)}
 #age .book .btn{grid-column:1/-1;min-height:60px}
 #age .split,#age .visit,#age .story .box{grid-template-columns:1fr;gap:40px}
@@ -236,7 +235,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 #age .util .wrap{justify-content:flex-end}
 #age .hero{height:78vh;min-height:520px}
 #age .hero .ctrl{right:18px;bottom:92px}
-#age .book form{grid-template-columns:1fr}
+#age .book .bform{grid-template-columns:1fr}
 #age .card{flex-basis:86%}
 #age .feat{grid-template-columns:1fr}
 #age .story .txt{padding:32px 24px}

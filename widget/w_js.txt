@@ -40,6 +40,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 const menu=document.getElementById('menu');
 document.getElementById('burger').onclick=()=>menu.classList.toggle('open');
 menu.onclick=e=>{if(e.target.tagName==='A')menu.classList.remove('open')};
-document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bookMsg').style.display='block'});
+document.getElementById('bookBtn').addEventListener('click',()=>{const f=document.getElementById('bookForm');const bad=[...f.querySelectorAll('[required]')].find(x=>!x.value);if(bad){bad.focus();return}document.getElementById('bookMsg').style.display='block'});
 const fillImg=r=>r.querySelectorAll('[data-img]').forEach(e=>{e.src=IMG[e.dataset.img]});fillImg(document.getElementById('age'));document.getElementById('age').style.setProperty('--cta-bg','url('+IMG['h2.jpg']+')');
 })();
